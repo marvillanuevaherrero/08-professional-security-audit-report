@@ -1,0 +1,6 @@
+id,source,observation,classification
+EV-01,Illustrative AD policy snapshot,Configured minimum password length 8; lockout disabled.,Synthetic
+EV-02,Illustrative local HTTP test transcript,Cross-owner access returned 200 in the baseline fixture.,Synthetic
+EV-03,Illustrative vulnerability queue,One high-priority item lacks a recorded remediation deadline.,Synthetic
+EV-04,Illustrative detection test matrix,A repeated-failure marker and valid-account marker were missed.,Synthetic
+EV-05,Illustrative access-review register,An enabled privileged fixture account lacks a documented owner review.,Synthetic

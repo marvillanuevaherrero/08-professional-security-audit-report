@@ -1,0 +1,12 @@
+# Risk acceptance record (blank template)
+- Engagement / finding ID:
+- Asset and owner:
+- Inherent risk and rationale:
+- Existing and additional compensating controls:
+- Residual risk and uncertainty:
+- Business justification:
+- Acceptance decision and responsible approver:
+- Effective date and expiry:
+- Monitoring requirements:
+- Reassessment trigger:
+- Evidence references:

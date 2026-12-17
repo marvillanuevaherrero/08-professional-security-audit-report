@@ -1,0 +1,6 @@
+id,title,asset,score,band,owner,due_date,status,acceptance
+AUD-01,Missing server-side object ownership enforcement,Document service (WEB-LAB),20,Critical,Application engineering,2026-12-24,Open,"Non-owner requests are denied, owner requests succeed, and automated controls pass."
+AUD-02,Identity policy requires hardening review,Identity service (AD-LAB),12,High,Identity operations,2027-01-16,Open,Approved settings and test evidence are recorded; authentication and availability impacts reviewed.
+AUD-04,Incomplete detection validation,Detection workflow (SOC-LAB),12,High,SOC engineering,2027-01-16,Open,"Document positive/negative results, alert routing, independent validation and rolling monitoring."
+AUD-03,Remediation deadlines not consistently recorded,Asset inventory and vulnerability process (VM-LAB),9,Medium,Vulnerability management,2027-01-16,Open,All high-priority queue records have owners and dates; exceptions have written approval.
+AUD-05,Privileged account review not documented,Identity service (AD-LAB),8,Medium,Identity governance,2027-02-15,Open,"Review record includes accountable approver, decision, date and next review."

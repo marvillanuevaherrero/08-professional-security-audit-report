@@ -1,0 +1,143 @@
+{
+  "engagement_id": "AUD-LAB-2026-01",
+  "organization": "Northstar Training Services (fictional)",
+  "report_date": "2026-12-17",
+  "objective": "Assess selected identity, web access control, vulnerability-management and detection controls in a fictional isolated lab.",
+  "scope": [
+    "Identity service (AD-LAB)",
+    "Document service (WEB-LAB)",
+    "Asset inventory and vulnerability process (VM-LAB)",
+    "Detection workflow (SOC-LAB)"
+  ],
+  "out_of_scope": [
+    "Production infrastructure",
+    "Third-party services",
+    "Legal or regulatory attestation",
+    "Physical security",
+    "Full source-code review"
+  ],
+  "evidence": [
+    {
+      "id": "EV-01",
+      "source": "Illustrative AD policy snapshot",
+      "observation": "Configured minimum password length 8; lockout disabled.",
+      "classification": "Synthetic"
+    },
+    {
+      "id": "EV-02",
+      "source": "Illustrative local HTTP test transcript",
+      "observation": "Cross-owner access returned 200 in the baseline fixture.",
+      "classification": "Synthetic"
+    },
+    {
+      "id": "EV-03",
+      "source": "Illustrative vulnerability queue",
+      "observation": "One high-priority item lacks a recorded remediation deadline.",
+      "classification": "Synthetic"
+    },
+    {
+      "id": "EV-04",
+      "source": "Illustrative detection test matrix",
+      "observation": "A repeated-failure marker and valid-account marker were missed.",
+      "classification": "Synthetic"
+    },
+    {
+      "id": "EV-05",
+      "source": "Illustrative access-review register",
+      "observation": "An enabled privileged fixture account lacks a documented owner review.",
+      "classification": "Synthetic"
+    }
+  ],
+  "findings": [
+    {
+      "id": "AUD-01",
+      "title": "Missing server-side object ownership enforcement",
+      "asset": "Document service (WEB-LAB)",
+      "control": "Access control",
+      "likelihood": 4,
+      "impact": 5,
+      "evidence_ids": [
+        "EV-02"
+      ],
+      "observation": "A fictional authenticated account accessed a record assigned to a different fictional owner.",
+      "business_impact": "In a real equivalent service, customers could see information intended for another account.",
+      "recommendation": "Implement server-side authorization on every object request; add regression tests for owner, non-owner and unauthenticated contexts.",
+      "owner": "Application engineering",
+      "target_days": 7,
+      "acceptance": "Non-owner requests are denied, owner requests succeed, and automated controls pass.",
+      "status": "Open"
+    },
+    {
+      "id": "AUD-02",
+      "title": "Identity policy requires hardening review",
+      "asset": "Identity service (AD-LAB)",
+      "control": "Authentication",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence_ids": [
+        "EV-01"
+      ],
+      "observation": "Fictional policy contains limited minimum length and no lockout threshold.",
+      "business_impact": "Weak authentication policy could raise the risk of account compromise in a comparable environment.",
+      "recommendation": "Agree on an appropriate password and failure-handling policy, with monitoring and exception governance.",
+      "owner": "Identity operations",
+      "target_days": 30,
+      "acceptance": "Approved settings and test evidence are recorded; authentication and availability impacts reviewed.",
+      "status": "Open"
+    },
+    {
+      "id": "AUD-03",
+      "title": "Remediation deadlines not consistently recorded",
+      "asset": "Asset inventory and vulnerability process (VM-LAB)",
+      "control": "Vulnerability governance",
+      "likelihood": 3,
+      "impact": 3,
+      "evidence_ids": [
+        "EV-03"
+      ],
+      "observation": "A high-priority fictional finding has no documented target date.",
+      "business_impact": "Untracked exposure can persist beyond the intended remediation period.",
+      "recommendation": "Require asset owner, severity, due date, and evidence-based closure in the remediation register.",
+      "owner": "Vulnerability management",
+      "target_days": 30,
+      "acceptance": "All high-priority queue records have owners and dates; exceptions have written approval.",
+      "status": "Open"
+    },
+    {
+      "id": "AUD-04",
+      "title": "Incomplete detection validation",
+      "asset": "Detection workflow (SOC-LAB)",
+      "control": "Monitoring and detection",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence_ids": [
+        "EV-04"
+      ],
+      "observation": "Two positive synthetic validation cases did not trigger a baseline alert.",
+      "business_impact": "Comparable monitoring gaps could delay detection and incident handling.",
+      "recommendation": "Tune rules, add missing coverage, verify benign negatives and independent representative data.",
+      "owner": "SOC engineering",
+      "target_days": 30,
+      "acceptance": "Document positive/negative results, alert routing, independent validation and rolling monitoring.",
+      "status": "Open"
+    },
+    {
+      "id": "AUD-05",
+      "title": "Privileged account review not documented",
+      "asset": "Identity service (AD-LAB)",
+      "control": "Privileged access",
+      "likelihood": 2,
+      "impact": 4,
+      "evidence_ids": [
+        "EV-05"
+      ],
+      "observation": "The fictional privileged account lacks a recorded review.",
+      "business_impact": "Privilege can accumulate without accountability.",
+      "recommendation": "Assign ownership, confirm business need and schedule recurring review.",
+      "owner": "Identity governance",
+      "target_days": 60,
+      "acceptance": "Review record includes accountable approver, decision, date and next review.",
+      "status": "Open"
+    }
+  ]
+}

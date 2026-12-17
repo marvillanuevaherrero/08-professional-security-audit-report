@@ -1,0 +1,12 @@
+# Retest record (blank template)
+- Finding ID:
+- Change ticket:
+- Authorized scope:
+- Test date / verifier:
+- Acceptance criteria:
+- Procedure:
+- Observations:
+- Evidence IDs:
+- Result: pass / fail / inconclusive
+- Residual risk:
+- Owner approval:
