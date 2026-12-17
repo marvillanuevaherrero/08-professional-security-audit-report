@@ -1,5 +1,7 @@
 # Professional Security Audit Report
 
+[![Lab validation](https://github.com/marvillanuevaherrero/08-professional-security-audit-report/actions/workflows/ci.yml/badge.svg)](https://github.com/marvillanuevaherrero/08-professional-security-audit-report/actions/workflows/ci.yml)
+
 A consultancy-style security audit case study for a fictional organization, featuring a versioned evidence register, a risk model, an executive report, a technical finding register, action plan, and a reproducible report generator.
 
 **Author:** Mar Villanueva Herrero · Cybersecurity engineering portfolio
@@ -60,9 +62,6 @@ This is a fictional case study, not a client audit, legal compliance attestation
 
 The tracked sample artifacts can be regenerated using the commands above. Keep any real evidence out of public Git history. Do not publish identifying logs, credentials or customer information. The tests verify the implemented behavior, not an external environment.
 
-## Suggested GitHub topics
-
-security-audit, cybersecurity-consulting, risk-management, governance
 
 ## License
 
